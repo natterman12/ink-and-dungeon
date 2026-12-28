@@ -1,11 +1,11 @@
-# Ink & Dungeon (working title)
+# The Wanderer (working title)
 
 A roguelike dungeon crawler where every fight is a card duel. This page is only for downloading test builds.
 
 **[Download the newest test build](https://github.com/natterman12/ink-and-dungeon/releases)** (Windows 10 or 11, 64 bit)
 
 1. Download the zip file and unpack it into a folder.
-2. Start `InkAndDungeon.exe`.
+2. Start `TheWanderer.exe`.
 3. Windows may say "Windows protected your PC", because the test build is not signed. Choose "More info", then "Run anyway".
 
 ![Walking through the snowy forest](map.png)
